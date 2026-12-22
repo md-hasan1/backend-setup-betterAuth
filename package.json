@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node init && node dist/server.js",
-    "build": "node init && prisma generate && tsup",
-    "dev": "node init && tsx watch src/server.ts",
+    "start": "node dist/server.js",
+    "build": "prisma generate && tsup",
+    "dev": "tsx watch src/server.ts",
     "generate": "prisma generate",
     "module": "node src/generate-module.js",
     "migrate": "prisma migrate dev",
